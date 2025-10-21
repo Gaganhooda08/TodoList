@@ -14,3 +14,58 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+📝 React + Vite Todo List App
+
+A responsive and feature-rich Todo List application built with **React** and **Vite**. This app allows users to add, edit, delete, search, and filter tasks with persistent storage using **localStorage**. It supports dark/light themes and provides a clean, modular codebase ideal for learning component design and state management.
+
+---
+
+🚀 Features
+
+- ✅ Add new tasks
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks
+- ✅ Mark tasks as done/undo
+- 🔍 Search tasks by keyword
+- 🧭 Filter by status: All / Done / Pending
+- 📦 Persistent storage via `localStorage`
+- 🎨 Dark/light theme support via `prefers-color-scheme`
+- 📊 Progress tracker (tasks completed vs total)
+
+---
+
+📁 Folder Structure
+Todo/
+├── public/
+│   └── vite.svg
+├── src/
+│   ├── components/
+│   │   ├── TodoItem.jsx
+│   │   ├── TodoForm.jsx
+│   │   └── TodoFilters.jsx
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   ├── main.jsx
+│   └── TodoList.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+
+---
+
+🛠️ Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/gaganhooda08/TodoList.git
+cd TodoList
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
